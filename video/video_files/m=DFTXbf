@@ -1,0 +1,35 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.m("DFTXbf");
+/*
+
+ Copyright 2020 Google Inc.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ THE SOFTWARE.
+*/
+var sEf=function(a){return a.ariaLabel+", "+_.FB(a.wC,3)},tEf=function(a){return a.ariaLabel},uEf={ega:"mdc-circular-progress--indeterminate",Z$:"mdc-circular-progress--closed"},vEf={uG:"aria-hidden",qua:"aria-valuenow",ohf:".mdc-circular-progress__determinate-circle",ahc:"r",qLd:"stroke-dashoffset"};var wEf={},xEf=(wEf[uEf.Z$]="kIxGYd",wEf[uEf.ega]="a2lzue",wEf);var yEf=function(a){_.ED.call(this,Object.assign({},yEf.ka,a))};_.D(yEf,_.ED);_.k=yEf.prototype;_.k.init=function(){this.closed=this.Ib.hasClass(uEf.Z$);this.ka=!this.Ib.hasClass(uEf.ega);this.progress=0;this.ka&&this.Ib.setAttribute(vEf.qua,this.progress.toString());this.radius=Number(this.Ib.Vuc(vEf.ahc))};_.k.pOa=function(a){(this.ka=a)?(this.Ib.removeClass(uEf.ega),this.Rz(this.progress)):(this.Ib.addClass(uEf.ega),this.Ib.removeAttribute(vEf.qua))};_.k.eda=function(){return this.ka};
+_.k.Rz=function(a){this.progress=a;this.ka&&(this.Ib.yRc(vEf.qLd,""+2*(1-this.progress)*Math.PI*this.radius),this.Ib.setAttribute(vEf.qua,this.progress.toString()))};_.k.uO=function(){return this.progress};_.k.open=function(){this.closed=!1;this.Ib.removeClass(uEf.Z$);this.Ib.removeAttribute(vEf.uG)};_.k.close=function(){this.closed=!0;this.Ib.addClass(uEf.Z$);this.Ib.setAttribute(vEf.uG,"true")};_.k.Jq=function(){return this.closed};
+_.Lf.Object.defineProperties(yEf,{Ll:{configurable:!0,enumerable:!0,get:function(){return uEf}},strings:{configurable:!0,enumerable:!0,get:function(){return vEf}},ka:{configurable:!0,enumerable:!0,get:function(){return{addClass:function(){},Vuc:function(){return null},hasClass:function(){return!1},removeClass:function(){},removeAttribute:function(){},setAttribute:function(){},yRc:function(){}}}}});var AEf=function(a){_.z.call(this,a.Ka);this.Kf=a.Rc.Kf;this.foundation=new yEf(this.wm());this.foundation.init();this.Rz(_.Wl(this.getRoot().getData("progressvalue")));zEf(this);_.rEf(this.getRoot())};_.D(AEf,_.z);AEf.Ea=function(){return{Rc:{Kf:_.wo}}};_.k=AEf.prototype;_.k.open=function(){this.foundation.open();this.getRoot().removeAttr(vEf.uG)};_.k.close=function(){this.foundation.close();this.getRoot().Xb(vEf.uG,"true")};_.k.pOa=function(a){this.foundation.pOa(a);zEf(this)};_.k.eda=function(){return this.foundation.eda()};
+_.k.Rz=function(a){this.foundation.Rz(a);zEf(this)};_.k.uO=function(){return this.foundation.uO()};_.k.Jq=function(){return this.foundation.Jq()};var BEf=function(a){return a.Ca("LbNpof")},zEf=function(a){var b=a.Va("a2gnBb");b.size()&&(a=a.foundation.eda()?a.Kf.Eg(sEf,{ariaLabel:BEf(a).Pc("aria-label"),wC:a.foundation.uO()}):a.Kf.Eg(tEf,{ariaLabel:BEf(a).Pc("aria-label")}),b.Sb(a))},CEf=function(a,b){switch(b){case vEf.uG:return a.getRoot();default:return BEf(a)}};
+AEf.prototype.wm=function(){var a=this;return{addClass:function(b){return BEf(a).addClass(xEf[b])},Vuc:function(b){return a.Ca("MU5Wmf").Pc(b)||null},hasClass:function(b){return BEf(a).hasClass(xEf[b])},removeClass:function(b){return BEf(a).removeClass(xEf[b])},removeAttribute:function(b){CEf(a,b).removeAttr(b)},setAttribute:function(b,c){CEf(a,b).Xb(b,c)},yRc:function(b,c){return a.Ca("MU5Wmf").Xb(b,c)}}};_.L(AEf.prototype,"qdulke",function(){return this.Jq});_.L(AEf.prototype,"voETec",function(){return this.uO});
+_.L(AEf.prototype,"u97Xue",function(){return this.eda});_.L(AEf.prototype,"TvD9Pc",function(){return this.close});_.L(AEf.prototype,"FNFY6c",function(){return this.open});_.Mq(_.ZWb,AEf);
+_.n();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.
